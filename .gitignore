@@ -1,0 +1,39 @@
+# --- secrets: never commit ---
+.env
+*.env
+secrets.py
+secrets.h
+arduino_secrets.h
+config.local.*
+*_secrets.*
+*.key
+*.pem
+credentials*.json
+mosquitto/config/passwd
+cloudflared/*.json
+homeassistant/config/secrets.yaml
+homeassistant/config/.storage/
+
+# --- runtime data / media ---
+*.log
+*.db
+*.sqlite*
+recordings/
+captures/
+*.h264
+*.mp4
+*.mkv
+*.mp3
+*.wav
+*.flac
+*.m4a
+
+# --- python / build ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+install/
+log/
+.vscode/
